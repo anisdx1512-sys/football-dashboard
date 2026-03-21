@@ -601,10 +601,10 @@ with st.sidebar:
 
     st.markdown("### 📂 Data Source")
     uploaded = st.file_uploader(
-        label="Upload FBref CSV",
-        type=["csv"],
-        help="Export player data from FBref.com as a CSV file and upload it here.",
-    )
+    label="Upload FBref CSV",
+    help="Export player data from FBref.com as a CSV file and upload it here.",
+)
+
 
     st.markdown("---")
     st.markdown("### ℹ️ How to use")
